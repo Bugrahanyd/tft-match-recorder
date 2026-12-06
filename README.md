@@ -6,7 +6,6 @@ C# (.NET Framework 4.8, WinForms), about 2.2k lines, no third-party NuGet packag
 
 > Built with Claude Code assistance. / Claude Code yardımıyla geliştirildi.
 
-![Screenshot placeholder](docs/screenshot-1.png)
 <!-- Ekran görüntüsü: tepsi menüsü ve "Bu maçı saklayayım mı?" penceresi buraya. -->
 
 ## English
